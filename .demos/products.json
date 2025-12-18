@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 1,
+    "Title": "Wireless Noise-Canceling Headphones",
+    "Price": 199.99,
+    "CategoryName": "Electronics"
+  },
+  {
+    "Id": 2,
+    "Title": "Ergonomic Office Chair",
+    "Price": 149.50,
+    "CategoryName": "Furniture"
+  },
+  {
+    "Id": 3,
+    "Title": "Organic Green Tea",
+    "Price": 12.90,
+    "CategoryName": "Groceries"
+  },
+  {
+    "Id": 4,
+    "Title": "Running Shoes Model X",
+    "Price": 89.95,
+    "CategoryName": "Sports"
+  },
+  {
+    "Id": 5,
+    "Title": "Smartphone Stand",
+    "Price": 15.00,
+    "CategoryName": "Accessories"
+  },
+  {
+    "Id": 6,
+    "Title": "4K Ultra HD Monitor",
+    "Price": 320.00,
+    "CategoryName": "Electronics"
+  },
+  {
+    "Id": 7,
+    "Title": "Stainless Steel Water Bottle",
+    "Price": 24.99,
+    "CategoryName": "Home & Kitchen"
+  },
+  {
+    "Id": 8,
+    "Title": "Bluetooth Speaker Mini",
+    "Price": 45.50,
+    "CategoryName": "Audio"
+  },
+  {
+    "Id": 9,
+    "Title": "Yoga Mat Professional",
+    "Price": 35.25,
+    "CategoryName": "Fitness"
+  },
+  {
+    "Id": 10,
+    "Title": "Mechanical Keyboard RGB",
+    "Price": 110.00,
+    "CategoryName": "Computers"
+  }
+]
