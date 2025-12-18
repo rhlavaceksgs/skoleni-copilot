@@ -12,8 +12,8 @@ public static class Endpoint
         })
         .WithName("GetBrokenServiceCode")
         .WithTags("Debug")
-        .WithSummary("Z�sk� k�d z BrokenService")
-        .WithDescription("Vrac� k�d z BrokenService pro debugging ��ely");
+        .WithSummary("Získá kód z BrokenService")
+        .WithDescription("Vrací kód z BrokenService pro debugging účely");
 
 
         route.MapGet("/vs2026", () =>

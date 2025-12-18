@@ -20,7 +20,7 @@ public static class ProductsEndpoint
             });
         })
         .WithName("GetProducts")
-        .WithSummary("Z�sk� seznam produkt� podle kategorie")
-        .WithDescription("Vrac� seznam produkt� filtrovan�ch podle zadan� kategorie");
+        .WithSummary("Získá seznam produktů podle kategorie")
+        .WithDescription("Vrací seznam produktů filtrovaných podle zadané kategorie");
     }
 }

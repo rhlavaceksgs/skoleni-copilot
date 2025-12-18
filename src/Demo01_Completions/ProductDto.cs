@@ -28,3 +28,19 @@ public class ProductDto
         return $"{Id}-{Title.Replace(" ", "-").Replace("č", "c").Replace("ř", "r").Replace("ž", "z").Replace("á", "a").Replace("é", "e").Replace("í", "i").Replace("ó", "o").Replace("ú", "u").Replace("ů", "u")}";
     }
 }
+
+
+// CategoryDto(Id, Name, Title, Description)
+public class CategoryDto
+{
+    [Key]
+    [Required]
+    public int Id { get; set; }
+
+    [Required]
+    public string Name { get; set; }
+
+    public string Title { get; set; }
+
+    public string Description { get; set; }
+}
