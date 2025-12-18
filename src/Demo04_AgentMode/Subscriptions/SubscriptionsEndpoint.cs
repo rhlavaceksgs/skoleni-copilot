@@ -19,7 +19,7 @@ public static class SubscriptionsEndpoint
             });
         })
         .WithName("GetSubscriptions")
-        .WithSummary("Získá seznam pøedplatnıch podle plánu")
-        .WithDescription("Vrací seznam pøedplatnıch filtrovanıch podle zadaného plánu");
+        .WithSummary("ZÃ­skÃ¡ seznam pÅ™edplatnÃ½ch podle plÃ¡nu")
+        .WithDescription("VracÃ­ seznam pÅ™edplatnÃ½ch filtrovanÃ½ch podle zadanÃ©ho plÃ¡nu");
     }
 }
